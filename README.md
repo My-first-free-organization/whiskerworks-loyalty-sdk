@@ -1,2 +1,8 @@
 # whiskerworks-loyalty-sdk
-WhiskerWorks loyalty sdk: part of the cat-commerce platform
+
+Owns the **loyalty** domain of WhiskerWorks.
+
+## Run
+```bash
+npm ci && npm run dev
+```
